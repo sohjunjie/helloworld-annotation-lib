@@ -1,0 +1,2 @@
+org.example.autoconfig.SpringContextAutoConfiguration
+org.example.autoconfig.AspectSetupAutoConfiguration

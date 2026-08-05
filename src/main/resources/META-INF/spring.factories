@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+org.example.autoconfig.SpringContextAutoConfiguration,\
+org.example.autoconfig.AspectSetupAutoConfiguration

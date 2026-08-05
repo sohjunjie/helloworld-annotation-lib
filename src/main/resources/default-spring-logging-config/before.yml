@@ -1,0 +1,4 @@
+invokeServiceFullMethodName: !query { path: $.spring-logging.serviceFullMethodName }
+logTime: !query { path: $.spring-logging.startTime }
+messageType: BEFORE
+message: !query { path: $.param }

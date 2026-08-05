@@ -1,0 +1,11 @@
+invokeServiceFullMethodName: !query { path: $.spring-logging.serviceFullMethodName }
+logTime: !query { path: $.spring-logging.endTime }
+timeTaken: !query { path: $.spring-logging.timeTaken }
+messageType: EXCEPTION
+message: !concat {
+  from: [
+    !const { value: "exiting service with exception message:" },
+    !query { path: $.exceptionMessage }
+  ],
+  separator: " "
+}
