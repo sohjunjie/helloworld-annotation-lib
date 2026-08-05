@@ -51,6 +51,15 @@ public class UserService {
 }
 ```
 
-## License
+## Sample Output
 
-Apache License 2.0
+```log
+2026-08-06 02:46:34.434  INFO [,,] 10780 --- [           main] org.example.Application                  : Started Application in 1.764 seconds (JVM running for 2.091)
+2026-08-06 02:46:34.505  INFO [,,] 10780 --- [           main] org.example.logger.SpringActionLogger    : {"messageType":"BEFORE","invokeServiceFullMethodName":"org.example.classes.ClassA.execute","message":{},"logTime":1785955594453}
+Executing GenClass B
+2026-08-06 02:46:34.506  INFO [,,] 10780 --- [           main] org.example.logger.SpringActionLogger    : {"timeTaken":52,"messageType":"AFTER","invokeServiceFullMethodName":"org.example.classes.ClassA.execute","logTime":1785955594505}
+2026-08-06 02:46:34.507  INFO [,,] 10780 --- [           main] org.example.logger.SpringActionLogger    : {"messageType":"BEFORE","invokeServiceFullMethodName":"org.example.classes.ClassB.execute","message":{},"logTime":1785955594507}
+Executing GenClass B
+2026-08-06 02:46:34.507  INFO [,,] 10780 --- [           main] org.example.logger.SpringActionLogger    : {"timeTaken":0,"messageType":"AFTER","invokeServiceFullMethodName":"org.example.classes.ClassB.execute","logTime":1785955594507}
+```
+
