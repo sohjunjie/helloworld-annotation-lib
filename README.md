@@ -43,7 +43,7 @@ Annotate your Spring service or component methods with `@ActionLogging`:
 @Service
 public class UserService {
 
-    @ActionLogging(action = "USER_LOGIN", description = "User login attempt")
+    @ActionLogging
     public User login(String username, String password) {
         // Business logic
         return new User(username);
